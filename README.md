@@ -2,13 +2,7 @@
 
 <h2>👨‍💻 GRC(Governance and compliance) Projects:</h2>
 
-- <b>Active directory homelab </b>
-  - C964) Power BI</b></i>
-- <b>SOA (Statment of Applicability)</b>
-   Audi</b></i>
-- <b> (Compliance)</b>
-  - 
-- <b>Power BI </b>
+
   -
 
 
@@ -17,10 +11,9 @@
 
 
 
-[twitter]:
-[youtube]: 
-[instagram]: 
-[linkedin]: 
+[twitter]: https://x.com/Nkhanyamba
+[instagram]: https://www.instagram.com/tshepo.tech/
+
 
 <!--
 **joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
